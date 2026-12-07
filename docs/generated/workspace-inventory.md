@@ -1,6 +1,6 @@
 # Workspace Inventory
 
-Generated: 2026-05-19T15:37:13.471Z
+Generated: 2026-12-07T09:13:54.008Z
 
 ```text
   AGENTS.md
